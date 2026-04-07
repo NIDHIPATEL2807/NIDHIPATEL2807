@@ -169,6 +169,87 @@ My work spans **GenAI products, perception pipelines, and full-stack application
 <!-- Animated Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
 
+
+
+## ⚡ Tech Stack  
+
+<!-- TECH STACK TABLE -->
+<table width="100%">
+	<thead>
+		<tr>
+			<th align="left" width="25%">Domain</th>
+			<th align="left" width="25%">Specialization</th>
+			<th align="right">Technologies</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td><b>Programming</b></td>
+			<td>Core Languages</td>
+			<td align="right">
+				<img src="https://img.shields.io/badge/C++-151b23?style=for-the-badge&logo=cplusplus"/>
+				<img src="https://img.shields.io/badge/Java-151b23?style=for-the-badge&logo=openjdk"/>
+				<img src="https://img.shields.io/badge/Python-151b23?style=for-the-badge&logo=python"/>
+				<img src="https://img.shields.io/badge/JavaScript-151b23?style=for-the-badge&logo=javascript"/>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="2"><b>Frontend</b></td>
+			<td>Frameworks</td>
+			<td align="right">
+				<img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react"/>
+				<img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs"/>
+			</td>
+		</tr>
+		<tr>
+			<td>Styling</td>
+			<td align="right">
+				<img src="https://img.shields.io/badge/TailwindCSS-151b23?style=for-the-badge&logo=tailwindcss"/>
+				<img src="https://img.shields.io/badge/shadcn/ui-151b23?style=for-the-badge"/>
+			</td>
+		</tr>
+		<tr>
+			<td><b>Backend</b></td>
+			<td>APIs & Services</td>
+			<td align="right">
+				<img src="https://img.shields.io/badge/Node.js-151b23?style=for-the-badge&logo=node.js"/>
+				<img src="https://img.shields.io/badge/Express.js-151b23?style=for-the-badge&logo=express"/>
+				<img src="https://img.shields.io/badge/Flask-151b23?style=for-the-badge&logo=flask"/>
+			</td>
+		</tr>
+		<tr>
+			<td><b>Databases</b></td>
+			<td>Storage</td>
+			<td align="right">
+				<img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb"/>
+				<img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql"/>
+				<img src="https://img.shields.io/badge/Firebase-151b23?style=for-the-badge&logo=firebase"/>
+			</td>
+		</tr>
+		<tr>
+			<td><b>AI / ML</b></td>
+			<td>Tools</td>
+			<td align="right">
+				<img src="https://img.shields.io/badge/LLaMA3-151b23?style=for-the-badge"/>
+				<img src="https://img.shields.io/badge/Gemini-151b23?style=for-the-badge"/>
+				<img src="https://img.shields.io/badge/LangChain-151b23?style=for-the-badge"/>
+				<img src="https://img.shields.io/badge/OCR_Tesseract-151b23?style=for-the-badge"/>
+			</td>
+		</tr>
+		<tr>
+			<td><b>Tools</b></td>
+			<td>DevOps & Workflow</td>
+			<td align="right">
+				<img src="https://img.shields.io/badge/Git-151b23?style=for-the-badge&logo=git"/>
+				<img src="https://img.shields.io/badge/Docker-151b23?style=for-the-badge&logo=docker"/>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
+
 <!-- ===================== GITHUB STATS ===================== -->
 
 ## 📊 GitHub Stats
